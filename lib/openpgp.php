@@ -92,7 +92,8 @@ class OpenPGP {
    * @see http://tools.ietf.org/html/rfc4880#section-12.2
    */
   static function bitlength($data) {
-    return (strlen($data) - 1) * 8 + (int)floor(log(ord($data[0]), 2)) + 1;
+    $first = ord($data[0]);
+    return (strlen($data) - 1) * 8 + ($first === 0 ? 0 : (int)floor(log($first, 2))) + 1;
   }
 
   static function decode_s2k_count($c) {

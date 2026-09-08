@@ -1,0 +1,18 @@
+{
+    "description": "Generated synthetic 512-bit RSA test key; never use for security or production.",
+    "generated_php": "8.3.32",
+    "timestamp": 1700000000,
+    "key_hex": {
+        "n": "cbf99dc69938819b759cb39a3b1d0b8c481294f68124713a4e540a39ed23f86e3224d5a73abe26c196d80b71f0bb2e553cc7281806a4e034c4a8cb4d0931b799",
+        "e": "010001",
+        "d": "8b9d4dcb33f123757f29451dda3c653d1dcfea3a57e6d3c1aeff83086732e9c57a7ba8739ba54622cab391712535aff8b38232dc6d82de7474642c97a13666a9",
+        "p": "ec19efc61e3f20a9f1386dbff9bb8a04efac55b33aef35713a8d9294b7fe34b3",
+        "q": "dd2a881b9854b0f7c94a20382159b67886c02ecbd65cdb43d07516922f504083",
+        "u": "e48a0fa0c0c157556201274fe9f102dbf14b4ff045562d583a053f1f9a9230eb"
+    },
+    "plaintext": "Synthetic OpenPGP compatibility fixture.",
+    "filename": "synthetic.txt",
+    "encrypted_message_base64": "wf8AAABMA1htqm7OHJ+AAQH5AIOyvAq0uHR5NcseuEiwZlk9zTOYT3x3/gdOPgZfUVHw8lK7zlWjSX7ban24OgKh1z2XYx6AzO/frwV110vDK9L/AAAAagHNjt0Sh9th2S0gDu6EjFp1frjl46U5ZxZMkEQumWtuX1JAFwOGu6gT5xvBXGzWMH7GFz/d3aJn+eCcF/OoFxylDpVFZclUOYB53CqCduMfvka1cAfKW1FkpSKmZSUrFF933aaIf5zvvjs=",
+    "encrypted_session_key_mpi_hex": "01f90083b2bc0ab4b8747935cb1eb848b066593dcd33984f7c77fe074e3e065f5151f0f252bbce55a3497edb6a7db83a02a1d73d97631e80ccefdfaf0575d74bc32b",
+    "expected_session_key_mpi_bits": 505
+}
