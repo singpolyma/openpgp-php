@@ -1,5 +1,9 @@
 <phpunit bootstrap="tests/bootstrap.php">
   <testsuites>
+    <testsuite name="BitLengthCompatibility">
+      <file>tests/Php85BitLengthCompatibilityTest.php</file>
+    </testsuite>
+
     <testsuite name="Serialization">
       <file>tests/suite.php</file>
     </testsuite>
